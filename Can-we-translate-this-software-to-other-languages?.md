@@ -1,0 +1,1 @@
+I won't translate this software to any other language, but you are free to Fork it and make the translation yourself.
